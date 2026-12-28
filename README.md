@@ -30,3 +30,10 @@ Author: Malaka (District-X), Dec 2026. Network: GenLayer Studio (61999).
 
 Deployment: not yet deployed — pending author approval (deploy from
 author wallet via CLI `--wallet browser`).
+
+## Deployment
+
+- Network: GenLayer Studio (studionet)
+- Contract: `0x06B50B6feFd8FE7a7D808ab0DB0b03692e5351Fb`
+- Deploy tx: `0x54f57e1926410e3217bba7cbd4d3514ccf64cd3c2a5a4fc34e81009f0e71bb4f`
+- Explorer: https://explorer-studio.genlayer.com/address/0x06B50B6feFd8FE7a7D808ab0DB0b03692e5351Fb
